@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../stylespyr.css">
+    
+</head>
+<body>
+    <header>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+
+        <ul class="navbar-nav nav-left">
+
+          <li class="nav-item">
+            <a href="casinoiniciado.html">
+              <button class="btn btn-outline-primary">Inicio</button>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a href="agregar.html">
+              <button class="btn btn-outline-primary">Recargar</button>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="retirar.html">
+              <button class="btn btn-outline-success">Retirar</button>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="perfil_usuario.html">
+              <button class="btn btn-outline-success">Mi perfil</button>
+            </a>
+          </li>
+
+
+        </ul>
+
+
+        <div class="navbar-brand mx-auto logo-center">
+          <a href="casinoiniciado.html">
+            <img src="../img/logo.png" class="logo-img" alt="Logo">
+          </a>
+        </div>
+
+        <form class="d-flex ms-auto" role="search">
+          <input class="form-control me-2" type="search" placeholder="En Mantenimiento..." aria-label="Search" disabled/>
+          <button class="btn btn-primary" type="submit" disabled>Acceder</button>
+        </form>
+
+      </div>
+    </nav>
+  </header>
+
+  <br>
+
+    <main>
+        <div class="contenedor">
+            <div class="card shadow-lg bg-dark text-white" style="max-width: 500px; width: 100%;">
+                <div class="card-body">
+                    <h1 class="card-title">¡Dinero retirado!</h1>
+                    <p class="card-text" id="mensajeMonto2"></p>
+                        <h2 class="card-text">Ha retirado <span id="montoSpan2"></span> pesos exitosamente de su cuenta.</h2>
+                        <div class="d-flex justify-content-center mt-4">
+                        <a href="casinoiniciado.html" class="btn btn-success">Inicio</a>
+                        </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+        
+<!--esto es solo para que funcione lo de retirar dinero con javascript-->
+    <script>
+        const monto2 = localStorage.getItem('montoRetirado');
+        if (monto2) {
+            document.getElementById('montoSpan2').innerText =`$${monto2}`;
+
+            localStorage.removeItem('montoRetirado');
+        }
+    </script>
+    
+</body>
+</html>

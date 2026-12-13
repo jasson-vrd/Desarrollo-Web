@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DESARROLLADORES</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Libertinus+Keyboard&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="../stylespyr.css">
+
+</head>
+
+<body>
+
+  <header>
+  <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+
+      <ul class="navbar-nav nav-left">
+        <li class="nav-item">
+          <div>
+            <a href="../index.html"><button class="btn btn-outline-primary me-2">Volver</button></a>
+          </div>
+        </li>
+        <li class="nav-item">
+          <button class="btn btn-outline-primary me-2" data-bs-toggle="modal" data-bs-target="#ModalRegistro">
+            Registrarse aquí </button>
+        </li>
+
+        <li class="nav-item">
+          <button class="btn btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalSesion">Iniciar
+            sesión</button>
+        </li>
+      </ul>
+
+      
+      <div class="navbar-brand mx-auto logo-center">
+        <a href="../index.html">
+        <img src="../img/logo.png" class="logo-img" alt="Logo">
+        </a>
+      </div>
+
+      <form class="d-flex ms-auto" role="search">
+        <input class="form-control me-2" type="" placeholder="En Mantenimiento..." aria-label="Search" disabled/>
+        <button class="btn btn-primary" type="submit" disabled>Acceder</button>
+      </form>
+
+    </div>
+  </nav>
+</header>  
+
+  <div class="modal fade" id="ModalSesion" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Inicio de Sesion</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-12">
+              <div id="msgAlerta" class="alert alert-danger alert-dismissible fade show d-none" role="alert">
+                <strong>Error</strong> Revise los campos marcados en contorno rojo.
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="login_nombre_usuario" placeholder="Nombre de Usuario">
+                <label for="floatingInput">Nombre de Usuario</label>
+              </div>
+              <div class="form-floating">
+                <input type="password" class="form-control" id="password" placeholder="Password">
+                <label for="floatingPassword">Contraseña</label>
+              </div>
+              <div class="form-text mt-3">
+                <a href="#" data-bs-toggle="modal" data-bs-target="#ModalRecuperar" data-bs-dismiss="modal">Recuperar
+                  contraseña</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+          <button type="button" class="btn btn-primary" onclick="validarLogin(this)">Ingresar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="modal fade" id="debeloguear" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-scrollable">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Requisito loguearse</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Debe loguearse para poder continuar
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        <a href="../index.html"></a>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#ModalSesion">Iniciar
+        sesión</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <div class="modal fade" id="ModalRegistro" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="exampleModalLabel">Registro</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-12">
+              <div id="msgAlertar" class="alert alert-danger alert-dismissible fade show d-none" role="alert">
+                <strong>Error</strong> Revise los campos marcados en contorno rojo.
+                <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-6">
+              <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="nombre_usuario" placeholder="Nombre de Usuario">
+                <label for="floatingnombre_usuario">Nombre de Usuario</label>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="nombre" placeholder="Nombre">
+                <label for="floatingnombre">Nombre</label>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="rut" placeholder="RUT">
+                <label for="floatingrut">RUT</label>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="form-floating mb-3">
+                <input type="text" class="form-control" id="apellido" placeholder="Apellido">
+                <label for="floatingapellido">Apellido</label>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="form-floating mb-3">
+                <input type="email" class="form-control" id="mail" placeholder="Email">
+                <label for="floatingmail">Correo Electrónico</label>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="form-floating mb-3">
+                <input type="password" class="form-control" id="contrasena" placeholder="Contraseña">
+                <label for="floatingcontrasena">Contraseña</label>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="form-floating mb-3">
+                <input type="date" class="form-control" id="fechaNacimiento" placeholder="Fecha de Nacimiento">
+                <label for="floatingfechaNacimiento">Fecha de Nacimiento</label>
+              </div>
+            </div>
+            <div class="col-6">
+              <div class="form-floating mb-3">
+                <input type="password" class="form-control" id="contrasena_2" placeholder="Confirmar Contraseña">
+                <label for="floatingcontrasena_2">Confirmar Contraseña</label>
+              </div>
+            </div>
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+            <button type="submit" class="btn btn-primary" onclick="validarRegistro(this)">Registrar</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="ModalRecuperar" tabindex="-1" aria-labelledby="ModalRecuperarLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+
+        <div class="modal-header">
+          <h1 class="modal-title fs-5" id="ModalRecuperarLabel">Recuperar Contraseña</h1>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+
+        <form>
+          <div class="modal-body">
+            <div class="mb-3">
+              <p class="text-muted">
+                Ingresa tu correo electrónico y te enviaremos un enlace para restablecer tu contraseña.
+              </p>
+            </div>
+
+            <div class="form-floating mb-3">
+              <input type="email" class="form-control" id="email_recuperar" placeholder="name@example.com" required>
+              <label for="email_recuperar">Correo electrónico</label>
+            </div>
+
+
+          </div>
+
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-primary">Enviar enlace</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+<div class="body container-fluid">
+<div class="textos-inicio">
+<h1 class="text-center mt-5"> OBJETIVO DEL CASINO </h1>
+</div>
+<div class="cuadro">
+<p2> Este es un casino online que se trata de apostar en la ruleta europea, el cual es ficticio, es un Proyecto de html + CSS (con bootstrap de forma prototipada) 
+  de alumnos de la Universidad Diego Portales donde su objetivo es plenamente académico.
+</p2>
+
+</div>
+
+<hr class="border-top py-3 text-center small text-muted">
+    <div class="textos-inicio">
+    <h1 class="text-center mt-5"> PROGRAMADORES DEL CASINO </h1>
+    </div>
+    <br>
+<div class="d-flex flex-wrap justify-content-center">
+
+ <div class="card m-2" style="width: 18rem;">
+    <img src="../img/Jasson.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title"><strong>Jasson Valverde</strong></h5>
+      <p class="card-text mb-1"><strong>Universidad: Diego Portales</strong></p>
+    <p class="card-text">Correo: <a href="mailto:jasson.valverde@mail.udp.cl">jasson.valverde@mail.udp.cl</a></p>
+    </div>
+  </div>
+
+
+  <div class="card m-2" style="width: 18rem;">
+  <img src="../img/Felipe.jpg" class="card-img-top" alt="Foto de Felipe">
+  <div class="card-body">
+    <h5 class="card-title">Felipe Silva</h5>
+    <p class="card-text mb-1"><strong>Universidad:Diego Portales</strong></p>
+    <p class="card-text">Correo: <a href="mailto:felipe.silva5@mail.udp.cl">felipe.silva5@mail.udp.cl</a></p>
+  </div>
+</div>
+
+  <div class="card m-2" style="width: 18rem;">
+    <img src="../img/Pancho.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <p2 class="card-text"> <strong> Francisco San Martin </strong> </p2>
+      <p class="card-text mb-1"><strong>Universidad: Diego Portales</strong></p>
+    <p class="card-text">Correo: <a href="mailto:francisco.sanmartin1@mail.udp.cl">francisco.sanmartin1@mail.udp.cl</a></p>
+    </div>
+  </div>
+
+
+  <div class="card m-2" style="width: 18rem;">
+    <img src="../img/Carlos.jpg" class="card-img-top" alt="...">
+    <div class="card-body">
+      <p2 class="card-text"> <strong>Carlos Araya </strong> </p2>
+      <p class="card-text mb-1"><strong>Universidad: Diego Portales</strong></p>
+    <p class="card-text">Correo: <a href="mailto:carlos.araya2@mail.udp.cl">carlos.araya2@mail.udp.cl</a></p>
+    </div>
+  </div>
+</div>
+
+<hr class="border-top py-3 text-center small text-muted">
+<div class="textos-inicio">
+<h1 class="text-center mt-5"> TECNOLOGIAS UTILIZADAS</h1>
+</div>
+<div class="cuadro">
+  <ul> 
+    
+    <p2><li> HTML </li>   </p2>
+    <p2> <li> CSS (con apoyo de boostrap) </li></p2>
+  
+  </ul>
+</div>
+<div class="textos-inicio">
+<h1 class="text-center mt-5"> ACLARACIÓN</h1>
+</div>
+<div class="cuadro">
+<p2> RECORDAR ESTE CASINO ES FICTICIO HECHO SOLO PARA FINES ACADÉMICOS</p2>
+  
+
+</div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+    <script src="../Archivos.js/validaciones.js"></script>
+    <script src="../Archivos.js/validaciones_registro.js"></script>
+    
+
+</body>
+</html>
