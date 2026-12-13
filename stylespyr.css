@@ -1,0 +1,527 @@
+body {
+  background-image: url('casinofondo.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  min-height: 100vh;
+
+}
+
+
+button {
+  background-color: #C0392B;
+}
+
+
+body.modal-open {
+  overflow: auto !important; 
+  padding-right: 0 !important; 
+}
+
+
+
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+button {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.btn-hover:hover{
+  background-color: green !important;
+}
+
+p {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+
+.contenedor1 {
+  display: flex;
+  justify-content: center; 
+  align-items: stretch;   
+  gap: 20px;               
+  margin: 20px auto;
+}
+
+.contenedor1 > .card {
+  flex: 0 0 45%;      
+  max-width: 500px;
+  min-height: 400px;  
+}
+
+.rounded-circle{
+  width: 150px; 
+  height: 150px; 
+  object-fit: cover;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+.logo-center {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.logo-img {
+  width: 245px;
+}
+
+
+.navbar {
+  background-color: #333333 !important;
+}
+
+.nav-left {
+  display: flex;
+  gap: 10px;
+
+  margin-left: 20px;
+
+}
+
+
+.nav-left .btn {
+  background-color: #C0392B;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+
+.nav-left .btn:hover {
+  background-color: green;
+}
+
+.btn-primary {
+  background-color: #C0392B;
+  border: none;
+}
+
+.btn-primary:hover {
+  background-color: green;
+  border: none;
+}
+
+
+.card-text>img {
+  height: 70vh;
+}
+
+.carousel-inner img {
+  max-height: 500px;
+  max-width: 1500px;
+  width: 100%;
+  object-fit: cover;
+  margin: 0 auto;
+  display: block;
+}
+
+.carousel-control-next-icon {
+  filter: invert(1);
+}
+
+/*lo de abajo es pagina regla */
+
+
+body {
+  background-image: url(casinofondo.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center;
+  min-height: 100vh;
+
+}
+
+h1 {
+  color: white
+}
+
+p {
+  color: white
+}
+
+.card-title {
+  color: black
+}
+
+.card-text {
+  color: black
+}
+
+button {
+  background-color: #C0392B;
+}
+
+h1 {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+button {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+p {
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+body {
+  margin: 0;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+
+
+nav {
+  background-color: #333333;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+
+.nav-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+
+.nav-buttons button {
+  background-color: #C0392B;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.nav-buttons button:hover {
+  background-color: #2de778;
+}
+
+
+.search-box input[type="text"] {
+  padding: 7px;
+  border: none;
+  border-radius: 5px;
+}
+
+.search-box button {
+  padding: 7px 12px;
+  margin-left: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: #C0392B;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.search-box button:hover {
+  background-color: #2de778;
+}
+
+.card-text>img {
+  height: 70vh;
+}
+
+.content-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin: 40px auto;
+  max-width: 1200px;
+}
+
+.image-container {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.card-container {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+}
+
+.custom-card {
+  background-color: black;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  height: 100%;
+
+
+}
+
+.contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 50px;
+  min-height: 100vh;
+}
+
+.image-container img[src="tableroruleta.jpg"] {
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.cuadro {
+  width: auto;
+  height: auto;
+  background-color: goldenrod;
+  border: 2px solid black;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+
+
+  transition: transform 0.3s ease;
+}
+
+.cuadro {
+  display: flex;
+  justify-content: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: black;
+
+}
+
+h3 {
+  color: white;
+  text-align: center;
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+  text-align: center;
+}
+
+.tabla {
+  margin-bottom: 25px;
+  padding: 25px;
+  border-radius: 10px;
+  background-color: #f8f9fa;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+  width: 100%;
+}
+
+th {
+  border: 1px solid #000;
+  padding: 8px;
+}
+
+.table-responsive {
+
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+
+
+.body7 {
+  width: 80%; 
+  margin: 0 auto; 
+}
+
+
+.carousel-caption p,
+.carousel-caption h5{
+  color: black;
+  background-color: goldenrod;
+  padding: 15px;
+  border: 3px solid  black;
+  border-radius: 10px;
+  
+  display: inline-block;
+}
+.card-body {
+  color: black;
+  background-color: goldenrod;
+  text-align: center;
+  padding: 20px;
+  border: 3px solid  black;
+  border-radius: 10px;
+  height: auto;
+  width: auto;
+
+}
+
+.card-bodyr {
+  padding: 15px;
+}
+
+
+.card-bodyp  {
+  color: black;
+  background-color: goldenrod;
+  text-align: center;
+  padding: 20px;
+  border: 3px solid  black;
+  border-radius: 10px;
+  height: auto;
+  width: auto;
+ }
+
+.card-bodyp p , h3{
+  color: black;
+}
+
+
+.textos-inicio{
+  display: flex;
+  justify-content: center;
+}
+
+.text-center {
+  color: black;
+  padding: 10px;
+  background-color: goldenrod;
+  border: 3px solid  black;
+  border-radius: 10px;
+  height: auto;
+  width: auto;
+}
+
+.modal-content{
+  background-color: goldenrod;
+  color: black;
+
+}
+
+.modal-title{
+  color: black;
+}
+
+/* cosas de la ruleta*/
+
+ /* Estilos para el contenedor de la ruleta */
+    .roulette-container {
+      position: relative;
+      width: 500px;
+      height: 500px;
+      margin: 0 auto;
+    }
+
+    /* El canvas donde dibujamos la ruleta */
+    #wheelCanvas {
+      width: 100%;
+      height: 100%;
+      transition: transform 5s cubic-bezier(0.25, 0.1, 0.25, 1); /* Suavizado del giro si usamos CSS, pero usaremos JS */
+    }
+
+    /* La flecha indicadora */
+    .arrow-indicator {
+      position: absolute;
+      top: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0; 
+      height: 0; 
+      border-left: 15px solid transparent;
+      border-right: 15px solid transparent;
+      border-top: 25px solid #FFD700; /* Triángulo dorado */
+      z-index: 10;
+      filter: drop-shadow(0 2px 2px rgba(0,0,0,0.5));
+    }
+
+    .textos-inicio {
+      margin-top: 20px;
+    }
+
+    .tabla {
+      width: 100%;
+      border-collapse: collapse;
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    .tabla th, .tabla td {
+      padding: 12px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .tabla th {
+      background-color: #333;
+      color: white;
+    }
+
+    .saldo-display {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #198754;
+      background: #fff;
+      padding: 10px 20px;
+      border-radius: 50px;
+      border: 2px solid #198754;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    /* Ocultar inputs según selección */
+    .hidden {
+      display: none;
+    }
